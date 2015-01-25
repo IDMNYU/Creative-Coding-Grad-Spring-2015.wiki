@@ -1,1 +1,16 @@
-Coming soon...
+# Tutorial Videos
+- [ICM Video Series](http://icm.shiffman.net/)
+- [Nature of Code on Vimeo](http://vimeo.com/channels/natureofcode)
+
+# Processing
+- [Open Processing](http://www.openprocessing.org/)
+
+# Openframeworks
+- [oFBook](https://github.com/openframeworks/ofBook/tree/master/chapters)
+
+# Inspiration
+- [Eyeo Festival](http://vimeo.com/eyeofestival/videos)
+- [Bees & Bombs Tumblr](http://beesandbombs.tumblr.com/)
+- [Prosthetic Knowledge](http://prostheticknowledge.tumblr.com/)
+- [Angular Geometry](http://angulargeometry.tumblr.com/)
+- [Creative Applications Network](http://www.creativeapplications.net/)
