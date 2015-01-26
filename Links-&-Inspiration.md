@@ -4,6 +4,7 @@
 
 # Processing
 - [Open Processing](http://www.openprocessing.org/)
+- [Learning Processing](http://www.learningprocessing.com/)
 
 # Openframeworks
 - [oFBook](https://github.com/openframeworks/ofBook/tree/master/chapters)
@@ -14,3 +15,4 @@
 - [Prosthetic Knowledge](http://prostheticknowledge.tumblr.com/)
 - [Angular Geometry](http://angulargeometry.tumblr.com/)
 - [Creative Applications Network](http://www.creativeapplications.net/)
+- [Hacking for artists](http://hackingforartists.com/)
