@@ -12,6 +12,7 @@
 # Inspiration
 - [Eyeo Festival](http://vimeo.com/eyeofestival/videos)
 - [Bees & Bombs Tumblr](http://beesandbombs.tumblr.com/)
+- [P5Art Tumblr](http://p5art.tumblr.com/)
 - [Prosthetic Knowledge](http://prostheticknowledge.tumblr.com/)
 - [Angular Geometry](http://angulargeometry.tumblr.com/)
 - [Creative Applications Network](http://www.creativeapplications.net/)
