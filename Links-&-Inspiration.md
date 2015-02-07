@@ -19,3 +19,6 @@
 - [Angular Geometry](http://angulargeometry.tumblr.com/)
 - [Creative Applications Network](http://www.creativeapplications.net/)
 - [Hacking for artists](http://hackingforartists.com/)
+
+#Other technologies
+- [Websockets](http://www.davesite.com/html5-code-tutorials/html5_interactive_intro_html_5/websockets/)
