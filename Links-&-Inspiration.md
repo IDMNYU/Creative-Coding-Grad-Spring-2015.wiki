@@ -6,6 +6,7 @@
 - [Open Processing](http://www.openprocessing.org/)
 - [Learning Processing](http://www.learningprocessing.com/)
 - [Processing Cheat Sheet](http://assets.surattack.com/files/processing_cheat_sheet_english.pdf)
+- [Joy of Processing](http://joyofprocessing.com/)
 
 # Openframeworks
 - [oFBook](https://github.com/openframeworks/ofBook/tree/master/chapters)
