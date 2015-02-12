@@ -3,3 +3,5 @@ Note: I can't guarantee that I'll always post class notes, but for the time bein
 Class 1: https://docs.google.com/presentation/d/1E2O1yalQ11v_QNOYuPwrZIgJFva2zxsIdvsLngbRtLE/edit?usp=sharing
 
 Class 2: https://docs.google.com/presentation/d/1KMCqFJudSKnhWdliRDJPuWWdq-WjH2jrp71AlzWDVO4/edit?usp=sharing
+
+Class 3: https://docs.google.com/presentation/d/1bbWjpFVe61LNR3l_IjBpFmZ8B63NptGgwG490ydWc6c/edit?usp=sharing
