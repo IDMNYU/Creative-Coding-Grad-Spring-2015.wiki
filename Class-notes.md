@@ -5,3 +5,5 @@ Class 1: https://docs.google.com/presentation/d/1E2O1yalQ11v_QNOYuPwrZIgJFva2zxs
 Class 2: https://docs.google.com/presentation/d/1KMCqFJudSKnhWdliRDJPuWWdq-WjH2jrp71AlzWDVO4/edit?usp=sharing
 
 Class 3: https://docs.google.com/presentation/d/1bbWjpFVe61LNR3l_IjBpFmZ8B63NptGgwG490ydWc6c/edit?usp=sharing
+
+Class 4: https://docs.google.com/presentation/d/16WneVKkEnNERMIsv0-qy7j2o2cRcNzNJMZkhPlAh4ig/edit?usp=sharing
