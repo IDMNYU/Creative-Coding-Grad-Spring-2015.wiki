@@ -7,3 +7,4 @@ The following are blogs maintained by students of Creative Coding DM-GY 6063:
 - Nick Petrilla: http://sites.bxmc.poly.edu/~nicholaspetrilla/creativecode/
 - Lauren Towles: https://ltcreativecoding.wordpress.com/2015/02/19/data-visualization/
 - Ann Wu: http://sites.bxmc.poly.edu/~annwu/cc/
+- Ritika Shandilya: https://rshandycreativecoding.wordpress.com
