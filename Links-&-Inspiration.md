@@ -20,6 +20,7 @@
 - [Creative Applications Network](http://www.creativeapplications.net/)
 - [Hacking for artists](http://hackingforartists.com/)
 - [Ligeti- Artikulation](https://www.youtube.com/watch?v=71hNl_skTZQ)
+- [Elevenplay dance with drones](https://www.youtube.com/watch?v=HQLORg5COiU)
 
 #Other technologies
 - [Websockets](http://www.davesite.com/html5-code-tutorials/html5_interactive_intro_html_5/websockets/)
