@@ -9,3 +9,4 @@ The following are blogs maintained by students of Creative Coding DM-GY 6063:
 - Ann Wu: http://sites.bxmc.poly.edu/~annwu/cc/
 - Ritika Shandilya: https://rshandycreativecoding.wordpress.com
 - Nithi P.: https://np1402.wordpress.com/
+- Shen-Fang Cheng: http://sites.bxmc.poly.edu/~shenfangcheng/CC/
