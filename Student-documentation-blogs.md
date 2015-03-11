@@ -3,6 +3,7 @@ The following are blogs maintained by students of Creative Coding DM-GY 6063:
 - Helen Cary: http://sites.bxmc.poly.edu/~HelenCarey/code/
 - Shen-Fang Cheng: http://sites.bxmc.poly.edu/~shenfangcheng/CC/
 - Joe Cosaluzzo: http://sites.bxmc.poly.edu/~josephcosaluzzo/CC
+- Charlotte Li:  http://charlottesept.weebly.com/code
 - Yun-Hsuan Lin: http://sites.bxmc.poly.edu/~yunhsuanlin/cc/
 - Rachana Oza: http://sites.bxmc.poly.edu/~rachanaoza/CC/
 - Nick Petrilla: http://sites.bxmc.poly.edu/~nicholaspetrilla/creativecode/
