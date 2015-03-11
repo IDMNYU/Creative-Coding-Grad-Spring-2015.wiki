@@ -11,5 +11,5 @@ The following are blogs maintained by students of Creative Coding DM-GY 6063:
 - Seori Sachs: http://sites.bxmc.poly.edu/~seorisachs/CC/
 - Ritika Shandilya: https://rshandycreativecoding.wordpress.com
 - Habib Tariq: https://habibtariq.wordpress.com/
-- Lauren Towles: https://ltcreativecoding.wordpress.com/2015/02/19/data-visualization/
+- Lauren Towles: https://ltcreativecoding.wordpress.com/
 - Ann Wu: http://sites.bxmc.poly.edu/~annwu/cc/
