@@ -10,6 +10,7 @@
 
 # Openframeworks
 - [oFBook](https://github.com/openframeworks/ofBook/tree/master/chapters)
+- [Openframeworks cheat sheet by Paul Cheng](https://www.dropbox.com/s/fcv9ux3c080xzq2/openFrameworks%20Cheat%20Sheet%20and%20Quick%20Reference%20V0.3.pdf?dl=0)
 
 # Random Inspiration
 - [Eyeo Festival](http://vimeo.com/eyeofestival/videos)
