@@ -9,6 +9,7 @@ The following are blogs maintained by students of Creative Coding DM-GY 6063:
 - Nick Petrilla: http://sites.bxmc.poly.edu/~nicholaspetrilla/creativecode/
 - Nithi P.: https://np1402.wordpress.com/
 - Seori Sachs: http://sites.bxmc.poly.edu/~seorisachs/CC/
+- Louis Sansano: http://sansanocreativecoding.tumblr.com/
 - Ritika Shandilya: https://rshandycreativecoding.wordpress.com
 - Habib Tariq: https://habibtariq.wordpress.com/
 - Lauren Towles: https://ltcreativecoding.wordpress.com/
