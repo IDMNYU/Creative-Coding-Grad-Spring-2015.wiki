@@ -13,3 +13,7 @@ Week 5: https://docs.google.com/presentation/d/1p0Gez9SMTsPJ1z4vX5WjqiCl9YIVDPF-
 Week 6: https://docs.google.com/presentation/d/1pPRxi0MdmQnS7hbXbmy575h1reMgdEj_fliRglg8hJs/edit?usp=sharing
 
 Week 8: https://docs.google.com/presentation/d/1pJywJoC9Wn78vbKx1B3IpXVn9BHzO7llPp_IMFW_zTM/edit?usp=sharing
+
+Week 9: No slides. Arduino workshop.
+
+Week 10: https://docs.google.com/presentation/d/1m6-1_yM_CH3uw7mqXMcuKuw94x1i-VLzYb33oSFYaZY/edit?usp=sharing
