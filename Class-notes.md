@@ -17,3 +17,5 @@ Week 8: https://docs.google.com/presentation/d/1pJywJoC9Wn78vbKx1B3IpXVn9BHzO7ll
 Week 9: No slides. Arduino workshop.
 
 Week 10: https://docs.google.com/presentation/d/1m6-1_yM_CH3uw7mqXMcuKuw94x1i-VLzYb33oSFYaZY/edit?usp=sharing
+
+Week 11: https://docs.google.com/presentation/d/1KeqWiD4QkspsvTe9B6GpSHEljBloWgjI8FVWs0rw-UI/edit?usp=sharing
